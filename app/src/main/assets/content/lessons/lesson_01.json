@@ -1,0 +1,83 @@
+{
+  "lesson": {
+    "id": 1,
+    "level": "N5",
+    "titleJa": "はじめまして",
+    "titleBn": "প্রথম পরিচয়",
+    "summaryBn": "নিজের পরিচয় দেওয়া, নাম-পেশা-দেশ বলা এবং হ্যাঁ/না প্রশ্ন করা শিখব।"
+  },
+  "vocab": [
+    {"japanese": "私", "reading": "わたし", "meaningBn": "আমি", "meaningEn": "I", "pos": "pronoun"},
+    {"japanese": "あなた", "reading": "あなた", "meaningBn": "তুমি, আপনি", "meaningEn": "you", "pos": "pronoun"},
+    {"japanese": "あの人", "reading": "あのひと", "meaningBn": "ঐ ব্যক্তি", "meaningEn": "that person", "pos": "pronoun"},
+    {"japanese": "〜さん", "reading": "〜さん", "meaningBn": "…সাহেব, …মহোদয়া (অন্যের নামের পরে বসে; নিজের নামের সাথে বলা হয় না)", "meaningEn": "Mr., Ms.", "pos": "suffix"},
+    {"japanese": "〜人", "reading": "〜じん", "meaningBn": "…দেশের মানুষ (দেশের নামের পরে বসে জাতীয়তা বোঝায়)", "meaningEn": "person from …", "pos": "suffix"},
+    {"japanese": "先生", "reading": "せんせい", "meaningBn": "শিক্ষক", "meaningEn": "teacher", "pos": "noun"},
+    {"japanese": "学生", "reading": "がくせい", "meaningBn": "শিক্ষার্থী", "meaningEn": "student", "pos": "noun"},
+    {"japanese": "会社員", "reading": "かいしゃいん", "meaningBn": "কোম্পানির কর্মচারী", "meaningEn": "company employee", "pos": "noun"},
+    {"japanese": "医者", "reading": "いしゃ", "meaningBn": "ডাক্তার", "meaningEn": "doctor", "pos": "noun"},
+    {"japanese": "エンジニア", "reading": "エンジニア", "meaningBn": "ইঞ্জিনিয়ার", "meaningEn": "engineer", "pos": "noun"},
+    {"japanese": "大学", "reading": "だいがく", "meaningBn": "বিশ্ববিদ্যালয়", "meaningEn": "university", "pos": "noun"},
+    {"japanese": "病院", "reading": "びょういん", "meaningBn": "হাসপাতাল", "meaningEn": "hospital", "pos": "noun"},
+    {"japanese": "誰", "reading": "だれ", "meaningBn": "কে", "meaningEn": "who", "pos": "interrogative"},
+    {"japanese": "何歳", "reading": "なんさい", "meaningBn": "কত বছর বয়স", "meaningEn": "how old", "pos": "interrogative"},
+    {"japanese": "はい", "reading": "はい", "meaningBn": "হ্যাঁ", "meaningEn": "yes", "pos": "expression"},
+    {"japanese": "いいえ", "reading": "いいえ", "meaningBn": "না", "meaningEn": "no", "pos": "expression"},
+    {"japanese": "日本", "reading": "にほん", "meaningBn": "জাপান", "meaningEn": "Japan", "pos": "noun"},
+    {"japanese": "バングラデシュ", "reading": "バングラデシュ", "meaningBn": "বাংলাদেশ", "meaningEn": "Bangladesh", "pos": "noun"},
+    {"japanese": "アメリカ", "reading": "アメリカ", "meaningBn": "যুক্তরাষ্ট্র", "meaningEn": "the United States", "pos": "noun"},
+    {"japanese": "はじめまして", "reading": "はじめまして", "meaningBn": "প্রথম দেখায় পরিচয়ের অভিবাদন (“আপনার সাথে পরিচিত হয়ে ভালো লাগল”)", "meaningEn": "How do you do?", "pos": "expression"},
+    {"japanese": "どうぞよろしくお願いします", "reading": "どうぞよろしくおねがいします", "meaningBn": "পরিচয়ের শেষে বলা হয় (“আপনার সহযোগিতা ও সুসম্পর্ক কামনা করি”)", "meaningEn": "Pleased to meet you", "pos": "expression"}
+  ],
+  "grammar": [
+    {
+      "pattern": "N₁は N₂です",
+      "explanationBn": "『N₁ হলো N₂』— সরল বিবৃতি। এখানে は-কে ‘ওয়া’ (wa) পড়া হয়; এটি বাক্যের বিষয় (topic) চিহ্নিত করে। です বাক্যকে ভদ্র রূপ দেয়। বাংলায় ‘আমি শিক্ষার্থী’ বলতে ক্রিয়া লাগে না, কিন্তু জাপানিতে বাক্যের শেষে です বসাতে হয়।",
+      "examples": [
+        {"japanese": "私は学生です。", "reading": "わたしはがくせいです。", "translationBn": "আমি শিক্ষার্থী।"},
+        {"japanese": "ラヒムさんは会社員です。", "reading": "ラヒムさんはかいしゃいんです。", "translationBn": "রহিম সাহেব কোম্পানির কর্মচারী।"},
+        {"japanese": "私はバングラデシュ人です。", "reading": "わたしはバングラデシュじんです。", "translationBn": "আমি বাংলাদেশি।"}
+      ]
+    },
+    {
+      "pattern": "N₁は N₂じゃありません",
+      "explanationBn": "না-বাচক রূপ: 『N₁ হলো N₂ নয়』। じゃありません কথ্য ও সাধারণ রূপ; লিখিত বা বেশি আনুষ্ঠানিক ক্ষেত্রে ではありません ব্যবহার করা হয়।",
+      "examples": [
+        {"japanese": "私は先生じゃありません。", "reading": "わたしはせんせいじゃありません。", "translationBn": "আমি শিক্ষক নই।"},
+        {"japanese": "あの人はエンジニアじゃありません。", "reading": "あのひとはエンジニアじゃありません。", "translationBn": "ঐ ব্যক্তি ইঞ্জিনিয়ার নন।"}
+      ]
+    },
+    {
+      "pattern": "文＋か",
+      "explanationBn": "বাক্যের শেষে か বসালেই সেটি প্রশ্ন হয়; আলাদা প্রশ্নচিহ্ন (?) লাগে না, তবে উচ্চারণে সুর শেষে একটু ওঠে। উত্তরে はい (হ্যাঁ) বা いいえ (না) বলা হয়। ‘কে’ জানতে 誰 (だれ) ব্যবহার করা হয়, আর উত্তরে সেই জায়গায় নামটি বসে।",
+      "examples": [
+        {"japanese": "あなたは学生ですか。", "reading": "あなたはがくせいですか。", "translationBn": "আপনি কি শিক্ষার্থী?"},
+        {"japanese": "はい、学生です。", "reading": "はい、がくせいです。", "translationBn": "হ্যাঁ, আমি শিক্ষার্থী।"},
+        {"japanese": "あの人は誰ですか。", "reading": "あのひとはだれですか。", "translationBn": "ঐ ব্যক্তি কে?"}
+      ]
+    },
+    {
+      "pattern": "N₁も",
+      "explanationBn": "『N₁-ও』। আগের বাক্যে যা বলা হয়েছে, N₁-এর ক্ষেত্রেও তা সত্য হলে は-এর জায়গায় も বসে।",
+      "examples": [
+        {"japanese": "ラヒムさんは学生です。カリムさんも学生です。", "reading": "ラヒムさんはがくせいです。カリムさんもがくせいです。", "translationBn": "রহিম সাহেব শিক্ষার্থী। করিম সাহেবও শিক্ষার্থী।"},
+        {"japanese": "私も会社員じゃありません。", "reading": "わたしもかいしゃいんじゃありません。", "translationBn": "আমিও কোম্পানির কর্মচারী নই।"}
+      ]
+    },
+    {
+      "pattern": "N₁の N₂",
+      "explanationBn": "『N₁-এর N₂』। の দুটি বিশেষ্যকে যুক্ত করে এবং মালিকানা, অধিভুক্তি বা সম্পর্ক বোঝায়। বাংলার ‘-এর/-র’ যে কাজ করে, জাপানিতে の ঠিক সেই কাজ করে।",
+      "examples": [
+        {"japanese": "私の先生は日本人です。", "reading": "わたしのせんせいはにほんじんです。", "translationBn": "আমার শিক্ষক জাপানি।"},
+        {"japanese": "ラヒムさんは大学の学生です。", "reading": "ラヒムさんはだいがくのがくせいです。", "translationBn": "রহিম সাহেব বিশ্ববিদ্যালয়ের শিক্ষার্থী।"}
+      ]
+    },
+    {
+      "pattern": "はじめまして。N₁です。どうぞよろしくお願いします。",
+      "explanationBn": "পরিচয়ের সময় সাধারণ ক্রম: অভিবাদন, নিজের নাম, শেষে সহযোগিতা কামনা। নিজের নামের পরে さん বসানো হয় না।",
+      "examples": [
+        {"japanese": "はじめまして。ラヒムです。バングラデシュ人です。どうぞよろしくお願いします。", "reading": "はじめまして。ラヒムです。バングラデシュじんです。どうぞよろしくおねがいします。", "translationBn": "প্রথম পরিচয়ে অভিবাদন। আমি রহিম। আমি বাংলাদেশি। আপনার সহযোগিতা কামনা করি।"}
+      ]
+    }
+  ]
+}
